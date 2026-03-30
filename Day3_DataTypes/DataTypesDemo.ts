@@ -77,8 +77,6 @@ console.log(notAssigend)
 let price:number;
 console.log(price); //undefined
 */
-
-
 // 5. ANY TYPE
 //loses TypeScript benefits
 /*

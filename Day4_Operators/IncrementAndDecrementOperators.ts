@@ -6,7 +6,6 @@ let x:number=10;
 //x++;    //post increment    //x=x+1;
 //console.log(x); //11
 
-
 //++x;   // pre-increment
 //console.log(x); //11
 
@@ -43,8 +42,3 @@ let res:number=--x;
 
 console.log(res); //9
 console.log(x); //9
-
-
-
-
-
