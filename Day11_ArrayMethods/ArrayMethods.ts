@@ -1,7 +1,7 @@
-
 let numbers: number[]=[1,2.3,4,5];
-let fruites: String[]=["apple","banana","orange"];
 
+let fruites: String[]=["apple","banana","orange"];
+/*
 console.log("Numbers array:",numbers); //{1,2.3,4,5}
 console.log("Fruites array:",fruites); //Output: ["apple","banana","orange"]
 
@@ -13,11 +13,14 @@ console.log("Length of fruites array:",fruites.length); //4
 //push() - Adds single/multiple elements to the end of an array
 //Syntx: array.push(elemnt1, ..., elementN)
 
-numbers.push(6,7,8)
-console.log("Numbers array after push:",numbers); //Output: [1,2.3,4,5,6,7,8]
-fruites.push("grapes","mango");
-console.log("Fruites array after push:",fruites); //Output: ["apple","banana","orange","grapes","mango"]
+*/
 
+numbers.push(6,7,8)
+//console.log("Numbers array after push:",numbers); //Output: [1,2.3,4,5,6,7,8]
+fruites.push("grapes","mango");
+//console.log("Fruites array after push:",fruites); //Output: ["apple","banana","orange","grapes","mango"]
+
+/*
 //2.pop() - removes the last element from an array and returns it
 //Syntax: array.pop()
 let lastfruit=fruites.pop(); //Output: "mango"
@@ -26,10 +29,9 @@ console.log("Last fruit removed:",lastfruit); //Output: "mango"
 
 //3.shift() - removes the first element from an array and returns it
 //Syntax: array.shift()
-
 let firstNumber=numbers.shift(); //Output: 1
 console.log("Numbers array after shift:",numbers); //Output: [2.3,4,5,6,7,8]
-console.log("First number removed:",numbers); //Output: 1
+console.log("First number removed:",firstNumber); //Output: 1
 
 //4. unshift() - Adds single/multiple elements to the beginning of an array
 //Syntax: array.unshift(element1, ..., elementN)
@@ -43,7 +45,6 @@ console.log("Fruites array after unshift:",fruites); //Output: ["kiwi","strawber
 let concatenatedNumbers=numbers.concat([9,10],[11,12]);
 
 console.log("concatenated numbers array:",concatenatedNumbers); //Output: [2.3,4,5,6,7,8] (original array remains unchanged)
-
 
 //6. slice() - Extracts a section of an array
 //starting insex starts from zero
@@ -78,7 +79,6 @@ console.log("Deleted fruits:",deletedFruits); //Output: ["strawberry","watermelo
 //8. indexOf() - Finds the index of an elemnt, if elemnt not found the return -1
 //syntax : array.indexof(SearchElement) (or) array.indexof(searchElemnt, starting index)
 
-
 //Ex : 1
 let bananaIndex=fruites.indexOf("banana");
 console.log("Index of banana", bananaIndex); //3
@@ -105,3 +105,7 @@ console.log("does fruites include apple" ,isBannaExist); //true
 
 //10. to String() -converts array to String
 //syntax array.to String()
+*/
+
+/*
+

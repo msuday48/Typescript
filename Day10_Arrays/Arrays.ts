@@ -87,5 +87,7 @@ function capitalizeWords(names:string[]): string[]
 
 let names1:string[] = ["john", "scott", "uday", "michael"];
 
-console.log(capitalizeWords(names1)); //["JOHN", "SCOTT", "UDAY", "MICHAEL"]
+console.log(capitalizeWords(names1)); 
+
+//["JOHN", "SCOTT", "UDAY", "MICHAEL"]
 

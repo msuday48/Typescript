@@ -65,12 +65,12 @@ let displayDetails=(id: number, name:String, mailid?:String ): void =>
     }
 }
 
-displayDetails(123,"john", "scot@gmail.com"); //compile time error because mailid is missing
-displayDetails(123,"scott")
+displayDetails(123,"john", "scot@gmail.com"); // calling the function with all parameters
+displayDetails(123,"scott") // calling the function without optional parameter
+displayDetails(123,"scott")//compile time error because mailid is missing
 
  */
 
-/*
 
 let DiscountCalculator = (price: number, rate : number = 0.50): void =>
 {
@@ -93,4 +93,3 @@ console.log(findElements(3,"john",2,1,"uday")); //5 parameters
 console.log(findElements(3,2,1)); //3 parametrs
 console.log(findElements("john","uday")); //parametrs
 
-*/

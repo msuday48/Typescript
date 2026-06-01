@@ -1,4 +1,4 @@
-//// if Statement Programs
+// if Statement Programs
 
 /*
 // Program 1: Check if a character is uppercase
@@ -13,7 +13,7 @@ if (num1 % 10 === 0) {
     console.log(`${num1} is a multiple of 10.`);
 }
 
-//// if..else Statement Programs
+// if..else Statement Programs
 
 // Program 3: Check if a person is a teenager (age between 13 and 19)
 let age1: number = 16;

@@ -19,7 +19,6 @@ console.log("printing fruites along with index for loop");
 for(let i in fruites)   //i reperesents indexes element in array
     {
     console.log(i, fruites[i]); // index along with value
-
 }
 
 //using arraow function
@@ -48,7 +47,6 @@ let squaredNumbers=numbers.map(function(element){
     return(element * element);
 })
 
-
 console.log("original array:", numbers)
 console.log("sqaured numbers:", squaredNumbers)
 */
@@ -73,7 +71,6 @@ console.log("Doubled Numbers ", doubledValues); //output [2,4,6,8,10]
 // It takes function as a parameter
 
 //Returns either same or fewer of elemnts compared to original array
-
 
 //Syntax : array .filter(function(currentvalue , index , array){})
 
@@ -105,14 +102,13 @@ console.log("Even numbers:" , evenNumbers)
 //Ex1 : Get the total sum of all the elements in an array
 
 /*
+
 let total = 0;
 
-for(let 1=0;i<numbers.length;i++)
+for(let i=0;i<numbers.length;i++)
 {
-total=taotal_numbers[i]; //1 2 3 6 10  // total is accumlator
-
+total=total+numbers[i]; //1 2 3 6 10  // total is accumlator
 }
-
 console.log("sum of all the numbers", total); //15
 }
 
@@ -127,12 +123,13 @@ console.log("sum of elemnts in array" , rescueResult) //15
 
 //===========================================================================================
 
-// 5. some() - Checks if any elemnt satisfies a condition
+// 5. some() - Checks if any element satisfies a condition
 // Retuns true if at least one element passes the condition, else false
 
 // Syntax : array.some(function(currentValue, index , array){})
 
 // Ex 1: check array contains negitive values
+
 /*
  let hasNegative=numbers.some((element)=> element<0);
 

@@ -9,7 +9,6 @@ function functionName(parameter): returnType
 functionName();  //calling the function/invoking the function
 */
 
-
 /*
 //Example 1: Named Function with no parametrs no return type
 
@@ -57,18 +56,18 @@ addNumbers(1, 2, 3, 4); // Sum of numbers is: 10
 */
 
 // Example 4: Named function with Rest parametrs - multiple types
-/*
-function findElemnts(...elements:(number |String)[]): number
+
+function findElemnts(...elements:(number |String )[]): number
 {
 
 return elements.length;
 
 }
+
 console.log(findElemnts(3,"john",2,1,"uday")); //5 parameters
 console.log(findElemnts(3,2,1)); //3 parametrs
 console.log(findElemnts("john","uday")); //parametrs
 
-*/
 //Example  5: named function with optional parametrs
 
 /*
@@ -83,7 +82,7 @@ function displayDetails(id: number, name:String, mailid?:String ): void
 }
 
 displayDetails(123,"john", "scot@gmail.com"); //compile time error because mailid is missing
- displayDetails(123,"scott")
+displayDetails(123,"scott")
 */
 
 //Example 6: Named function with default parameters
@@ -96,4 +95,3 @@ function calculateDiscount(price: number, rate : number = 0.50): void
 
 calculateDiscount(1000,0.30); // Discount Amount: 300                       
 calculateDiscount(1000); // Discount Amount: 500
-
