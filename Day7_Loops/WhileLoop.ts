@@ -1,3 +1,4 @@
+
 //while loop : A while loop executes as long as the condition is true
 
 /*
@@ -7,7 +8,7 @@ statements;
 */
 
 //Example: print 1....10
-
+/*
 let i:number=1;
 
 while(i<=5){
@@ -30,7 +31,7 @@ while(k<=2)
 */
 
 //Example 3  
-
+/*
 let j:number=1;
 
 while(j<=10){
@@ -52,7 +53,7 @@ while(a<=10){
     }
     a++;  //i=i+2
 }
-
+*/
 //Example4 : print number 10 9 8
 
 /*
@@ -64,6 +65,7 @@ while(i>=1)
    i--;
 }
    */
+
 
 /*
 while(true){

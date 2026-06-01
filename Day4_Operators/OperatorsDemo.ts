@@ -1,3 +1,4 @@
+/*
 let a:number=10, b:number=20;
 
 //Arithmetic operations
@@ -76,3 +77,4 @@ console.log("******** Mixing of Logical & Relational operators **********")
 
 console.log(20>10 && 10>5); // true
 console.log(10<20 || 5>10);  //true
+*/

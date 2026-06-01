@@ -1,5 +1,5 @@
 //break
-
+/*
 for(let i=1; i<=10; i++)
     {
     console.log(i);
@@ -19,8 +19,11 @@ for(let i=1; i<=10; i++)
     }
 
     for(let a=1; a<=10; a++){
-        if(a==3 ||a==5 || a==7){
+        if(a==3 ||a==5 || a==7)
+            {
             continue; // skip the no 3,5,7 and continue with the next iteration
         }
+        
         console.log(a);
     }
+        */

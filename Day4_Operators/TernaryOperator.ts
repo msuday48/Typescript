@@ -13,7 +13,7 @@ console.log(res);//200
 */
 
 //Example 2:
-
+/*
 let personAge:number=30;
 
 let res:string= (personAge>=18)? "Adult": "Minor";
@@ -21,3 +21,4 @@ let res:string= (personAge>=18)? "Adult": "Minor";
 
 
 console.log(res);  // Adult
+*/

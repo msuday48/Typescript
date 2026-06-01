@@ -152,7 +152,7 @@ console.log(pi);
 
 
 //Example1 : var (Hoisted with undefined) , let and const (Not Initialized)
-
+/*
 //console.log(a); // Undefined (var is hoisted)
 var a = 10;
 console.log(a)
@@ -166,4 +166,4 @@ console.log(b)
 //console.log(c); // ReferenceError: Cannot access 'c' before initialization
 const c = 30;
 console.log(c)
-
+*/

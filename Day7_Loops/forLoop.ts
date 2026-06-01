@@ -7,7 +7,7 @@ for(intialization: condition ; inc/dec){
 }
 
 */ 
-
+/*
 //Example 1: print 1 to 10
 
 for(let i=1; i<10; i++){
@@ -56,12 +56,9 @@ for(let m=1;m<=10;m++){
      console.log(a);
   }
 
-
   let b:number;
 
   for(b=1;b<=5;b++);
+   console.log(b); 
 
-    console.log(b);
-
-  
-
+   */

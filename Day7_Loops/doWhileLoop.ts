@@ -1,3 +1,4 @@
+/*
 // do-while loop : executes at least once before checking condition
 
 // Example 1: 1....5 (but starting from 10 to show behavior)
@@ -18,3 +19,4 @@ do {
     d--;
 } 
 while (d >= 1);
+*/

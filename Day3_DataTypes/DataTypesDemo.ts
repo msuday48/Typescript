@@ -118,7 +118,7 @@ function show():void
 
 show();
 */
-
+/*
 function sum(x:number, y:number):number
 {
     return(x+y);
@@ -127,3 +127,4 @@ function sum(x:number, y:number):number
 let res:number=sum(10,20);
 
 console.log(res)
+*/

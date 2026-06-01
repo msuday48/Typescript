@@ -1,3 +1,4 @@
+/*
 class ConditionalExamples {
 
     checkVoting(age: number): void {
@@ -103,3 +104,4 @@ obj.checkGrade(50);
 obj.checkBrowser("chrome");
 obj.checkDay(3);
 obj.checkResult(20, 5);
+*/
