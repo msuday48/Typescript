@@ -9,14 +9,12 @@ Any
 Union Type
 Void
 
-
 2) Non-Premitive Data Types(Objects)
 Array
 Class
 Function
 Interface
 Touple etc..
-
 */
 
 // 1. NUMBER TYPE
@@ -48,7 +46,6 @@ let firstName:string="John";
 let lastName:string='Kenedy';
 
 //console.log("Hello",firstName,lastName);  // Hello John Kenedy.
-
 
 let greeting:string=`Hello ${firstName} ${lastName}`;
 console.log(greeting);
@@ -105,7 +102,6 @@ console.log(id);
 id=true
 console.log(id);
 */
-
 
 // 7. VOID TYPE
 // Used for functions that don't return anything

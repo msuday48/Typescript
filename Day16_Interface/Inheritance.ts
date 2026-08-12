@@ -1,129 +1,130 @@
-// Inheritance:
-//A class can reuse the properties and methods of another class.  
-// Inheritance is a mechanism where one class (child) can inherit the properties and methods of another class (parent).
-// Inheritance allows you to reuse the functionality of an existing class without rewriting it.
+// ================================
+// SINGLE INHERITANCE
+// ================================
 
-// Method Overriding:
-// A subclass/child calss can provide a specific implementation of a method that is already defined in its superclass.
-// The method must have the same name, return type, and parameters.
-
-//A ----properties + methods     (Parent class/ BaseClass/Super class)
-//B extends A--- properties+methods ( Child class/ derived class/Sub class)
-
-
-//Parent class
-class Car
+class Animal
 {
-    name: string;
-    color: string;
-    model : string;
-
-    constructor(name:string, color:string, model:string)
+    eat()
     {
-        this.name=name;
-        this.color=color;
-        this.model=model;
-    }
-
-    start(){
-        console.log("Car started...")
-    }
-
-    stop()
-    {
-        console.log("Car stopped...")
-    }
-
-    displayInformation()
-    {
-        console.log(`Name: ${this.name}, Color: ${this.color}, Model: ${this.model}`);
-
+        console.log("Animal is eating...");
     }
 }
 
-//Child class - Honda
-class Honda extends Car
+// Dog inherits Animal
+// Single Inheritance
+class Dog extends Animal
 {
-    year: number;
-
-    constructor(name:string, color:string, model:string,year: number)
-    {   
-        super(name,color,model);
-        this.year=year;
-    }
-
-    //Method overriding
-    start()
+    bark()
     {
-        console.log("Honda started...")
+        console.log("Dog is barking...");
     }
-    
-    yom()
-    {
-        console.log(`Name: ${this.name}, Color: ${this.color}, Model: ${this.model}, YOM: ${this.year}`);
-    }
-
 }
 
+// ================================
+// MULTILEVEL INHERITANCE
+// ================================
 
-//Child class - Maruthi
-
-class Maruthi extends Car
+// Puppy inherits Dog
+// Animal -> Dog -> Puppy
+class Puppy extends Dog
 {
-
-    year: number;
-
-    constructor(name:string, color:string, model:string,year: number)
-    {   
-        super(name,color,model);
-        this.year=year;
-    }
-
-    //Method overriding
-    start()
+    weep()
     {
-        console.log("Maruthi started...")
+        console.log("Puppy is weeping...");
     }
-    
-    yom()
-    {
-        console.log(`Name: ${this.name}, Color: ${this.color}, Model: ${this.model}, YOM: ${this.year}`);
-    }
-
 }
 
+// ================================
+// HIERARCHICAL INHERITANCE
+// ================================
 
-//Usage
+// Cat also inherits Animal
+// Animal -> Dog
+// Animal -> Cat
 
-//Create Honda object
+class Cat extends Animal
+{
+    meow()
+    {
+        console.log("Cat is meowing...");
+    }
+}
 
-let honda=new Honda("Honda","Red","Honda city", 2024);
+// ================================
+// MULTIPLE INHERITANCE
+// (Using Interfaces)
+// ================================
 
-console.log(honda.name);
-console.log(honda.color);
-console.log(honda.model);
-console.log(honda.year);
+interface Flyable
+{
+    fly(): void;
+}
 
-honda.start(); //Honda started...   // called child class method( overrided)
-honda.displayInformation(); //Name: Honda, Color: Red, Model: Honda city     // Parent class
-honda.stop(); //Car stopped...  //Parent class
-honda.yom(); //Name: Honda, Color: Red, Model: Honda city, YOM: 2024    // Child class
+interface Swimmable
+{
+    swim(): void;
+}
 
+// Duck implements two interfaces
+// Multiple Inheritance through interfaces
 
-//Create Maruthi object
+class Duck implements Flyable, Swimmable
+{
+    fly()
+    {
+        console.log("Duck is flying...");
+    }
 
-let maruthi=new Maruthi("Maruthi","Blue", "Suzuki", 2023);
+    swim()
+    {
+        console.log("Duck is swimming...");
+    }
+}
 
-maruthi.start();  // child class
-maruthi.displayInformation(); //Name: Maruthi, Color: Blue, Model: Suzuki
-maruthi.stop();   // Parent
-maruthi.yom(); //Name: Maruthi, Color: Blue, Model: Suzuki, YOM: 2023
+// ================================
+// HYBRID INHERITANCE
+// Combination of
+// Hierarchical + Multilevel
+// ================================
 
-//Parent class varaible is holding child class object
+console.log("===== SINGLE INHERITANCE =====");
 
-let car:Car=new Honda("Honda","Red","Honda city", 2024);
+let dog = new Dog();
 
-car.displayInformation();  //Name: Honda, Color: Red, Model: Honda city
-car.start(); //Honda started.
+dog.eat();    // Parent method
+dog.bark();   // Child method
 
-//car.yom();   // Not accessible yom() defeind inside th child class but not thee in teh parent
+console.log("\n===== MULTILEVEL INHERITANCE =====");
+
+let puppy = new Puppy();
+
+puppy.eat();    // Animal
+puppy.bark();   // Dog
+puppy.weep();   // Puppy
+
+console.log("\n===== HIERARCHICAL INHERITANCE =====");
+
+let cat = new Cat();
+
+cat.eat();    // Animal
+cat.meow();   // Cat
+
+console.log("\n===== MULTIPLE INHERITANCE =====");
+
+let duck = new Duck();
+
+duck.fly();
+duck.swim();
+
+console.log("\n===== HYBRID INHERITANCE =====");
+
+// Hybrid = Hierarchical + Multilevel
+// Animal -> Dog -> Puppy
+// Animal -> Cat
+
+puppy.eat();
+puppy.bark();
+puppy.weep();
+
+cat.eat();
+cat.meow();

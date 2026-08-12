@@ -120,7 +120,6 @@ console.log(student2.getsummary());
 
 // SOLUTION → use Type Alias (Concept 3 below)
 
-
 // ============================================================
 // CONCEPT 3A — TYPE ALIAS
 // ============================================================
@@ -270,8 +269,7 @@ class Person {
     getDetails(): string {
         return `SSN: ${this.ssn}, Name: ${this.getFullName()}`;
         //                                ↑ calling own method via this
-    }
-}
+    }}
 
 // ── Creating objects (instances) from the class ───────────────
 // Each 'new Person(...)' call creates a SEPARATE independent object
@@ -299,7 +297,6 @@ console.log(person2.getFullName());  // Jane Smith
 //  3. Type Alias     | Separate     | ✅        | Multiple same-shaped objects
 //  4. Class          | Separate     | ✅        | Objects with shared logic
 //                                                 and constructor setup
-//
 // KEY RULE:
 //   → Template literals ALWAYS need backticks ` ` and ${ }
 //   → NEVER use $() or $ () — those are plain text, not expressions

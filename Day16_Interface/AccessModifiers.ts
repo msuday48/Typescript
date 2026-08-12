@@ -20,10 +20,8 @@ class Person
         console.log("Age:",this.age);
         console.log("SSN:",this.ssn);
         
-    }
-    
+    }    
 }
-
 
 //Child class
 class Employee extends Person
@@ -35,7 +33,6 @@ class Employee extends Person
         super(name,age,ssn);
         this.employeeId=employeeId;
     }
-
     public showEmployeeDetails()
     {
         console.log(this.name);   // public - accessible
@@ -43,15 +40,12 @@ class Employee extends Person
         //console.log(this.ssn);  // Error:private property
         console.log(this.employeeId);  // private, still we cann access since it is declared inside the same class
     }
-
 }
-
 
 let emp=new Employee("John",30,212312312,101);
 
 emp.displayinfo();
 emp.showEmployeeDetails();
-
 
 console.log(emp.name); // accessible 
 //console.log(emp.age); // Not accessible 

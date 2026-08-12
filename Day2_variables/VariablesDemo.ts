@@ -27,8 +27,6 @@ function varScope() {
 
 varScope();   // calling function
 
-
-
 // Example 2: let and const (Block Scope)
 function blockScope() {
     if (true) {
@@ -42,7 +40,6 @@ function blockScope() {
 }
 
 blockScope();
-
 
 
 // Example 3: Scope Difference (Function vs. Block Scope)

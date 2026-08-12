@@ -5,7 +5,6 @@
 
 Abstract method: we only signature of the method ( there is no implementation)
 
-
 interface InterfaceName
 {
 properties
@@ -20,9 +19,7 @@ abstract methods
 
 */
 
-
 //Example 1: Basic interface
-
 
 interface Person
 {
@@ -38,8 +35,6 @@ let student: Person= {
 console.log(student.name);
 console.log(student.age);
 console.log(student); //{ name: 'john', age: 30 }
-
-
 
 //Example 2: Optional Properties  (?)
 
@@ -77,7 +72,6 @@ interface Book
     display():void;   // abstract method
 }
 
-
 let b1: Book={
 
     title:"Learn Playwright",
@@ -100,8 +94,6 @@ console.log("After changing title:",b1.title);
 
 //b1.isbn="123-XYZ";  // Error: Cannot assign to 'isbn' because it is a read-only property
 
-
-
 //Example 4: Extending Interfaces (Inheritance is applicable)
 
 /*
@@ -116,7 +108,6 @@ interface Dog extends Animal{
     color:string;
 }
 
-
 let mydog:Dog={
     name:"Buddy",
     color:"Black"
@@ -125,7 +116,6 @@ let mydog:Dog={
 console.log(mydog.name,mydog.color); //Buddy Black
 
 */
-
 
 //Example 5: 
 // class can extends another class

@@ -26,7 +26,6 @@ function addNumbers(a: number, b: number): number
 {
     return (a + b);
 }
-
 let res:number = addNumbers(2,3);
 //console.log(res);
 
